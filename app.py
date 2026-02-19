@@ -6,6 +6,10 @@ import io
 app = Flask(__name__)
 CORS(app)
 
+@app.route("/")
+def home():
+    return jsonify({"status": "API funcionando"})
+
 @app.route("/encrypt", methods=["POST"])
 def encrypt_pdf():
     if "file" not in request.files:

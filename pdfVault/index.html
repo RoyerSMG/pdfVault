@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pdf-Vault</title>
+    <link rel="shortcut icon" href="icono.ico" type="image/x-icon">
+    <!-- <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=lock_person,upload_file,encrypted_add" /> -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="icon-title">
+            <span class="material-symbols-outlined">lock_person</span>
+        </div>
+        <div class="title">
+            <h1>Pdf<span style="color: #7861f4;">Vault</span></h1>
+        </div>
+    </header>
+    <main>
+        <section class="container-pdf" id="dropArea">
+            <div class="container-upload">
+                <span class="material-symbols-outlined">upload_file</span>
+
+                <label for="pdfInput" class="btn-upload">
+                    Seleccionar PDF
+                </label>
+
+                <input type="file" id="pdfInput" multiple accept="application/pdf" hidden>
+
+                <p id="fileName">Ningún archivo seleccionado</p>
+            </div>
+        </section>
+        <section class="container-encripted">
+            <div class="container-pass">
+                <h2 style="color: white; display: flex; align-items: center; margin-bottom: 20px;">
+                    <span style="color: #7861f4; margin-right: 5px;" class="material-symbols-outlined">encrypted_add</span>
+                    Seguridad
+                </h2>
+                <div class="group-pass">
+                    <div class="input-icon-pass">
+                        <span class="material-symbols-outlined">lock</span>
+                        <input type="text" id="password" placeholder="Ingresa tu contraseña">
+                    </div>
+                    <div class="input-icon-confirm">
+                        <span class="material-symbols-outlined">safety_check</span>
+                        <input type="text" id="confirmar-password" placeholder="Confirma tu contraseña">
+                    </div>
+                    <p id="passwordMessage"></p>
+                    <button id="encryptBtn" disabled>Proteger PDF</button>
+                </div>
+            </div>
+            <div class="container-dowmload">
+                <h2 style="color: white; display: flex; align-items: center; margin-bottom: 20px;">
+                    <span style="color: #7861f4; margin-right: 5px;" class="material-symbols-outlined">cloud_download</span>
+                    Descargar
+                </h2>
+                <div id="downloadArea">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Todos los derechos reservados - Royer Martinez 2026</p>
+    </footer>
+
+    <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

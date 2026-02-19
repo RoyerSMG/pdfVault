@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: 'inter', sans-serif;
+        background-color:rgb(23, 23, 43, 1);
+}
+
+header {
+    background-color: rgb(20, 20, 36);
+    height: 10%;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    box-shadow: 0px 4px 6px rgba(255, 255, 255, 0.1);
+}
+
+header .icon-title {
+    background-color: #7861f4;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+header .icon-title span {
+    color: white;
+    padding: 8px 5px;
+}
+
+header .title h1 {
+    color: white;
+}
+
+main {
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 10px;
+
+
+    margin: 2% 10%;
+    height: 80%;
+    align-items: stretch;
+}
+
+main section {
+    width: 100%;
+}
+
+.container-pdf {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+    box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.12),
+                0px 0px 40px rgba(120, 97, 244, 0.25);
+    border: 1px dashed gray;
+    border-radius: 10px;
+    height: 100%;
+}
+
+.container-pdf .container-upload {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+}
+
+.container-encripted {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100%;
+}
+
+.container-upload span {
+    font-size: 100px;
+    padding: 20px;
+    background-color: rgb(0, 0, 0, 0.2);
+    color: gray;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(255, 255, 255, 0.1);
+}
+
+.container-pass, .container-dowmload {
+    height: 50%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+
+    box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.12),
+                0px 0px 30px rgba(120, 97, 244, 0.25);
+}
+
+#downloadArea span:first-child {
+    background-color: #7861f4;
+    padding: 10px 15px 15px 15px;
+    border-radius: 10px;
+}
+
+.container-pass .group-pass {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.group-pass input {
+    height: 40px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.group-pass button {
+    height: 50px;
+    /* background-color: #7861f4; */
+    background: linear-gradient(to right, #7861f4, #5c47e0);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.input-icon-pass, .input-icon-confirm{
+    position: relative;
+    width: 100%;
+}
+
+.input-icon-pass span, .input-icon-confirm span {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #7861f4;
+    font-size: 22px;
+}
+
+.input-icon-pass input, .input-icon-confirm input {
+    width: 100%;
+    padding-left: 45px; /* espacio para el icono */
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.btn-upload{
+    background: linear-gradient(to right, #7861f4, #a89bff);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+    text-align: center;
+}
+
+#fileName{
+    margin-top: 15px;
+    color: white;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+footer {
+    height: 10%;
+    text-align: center;
+    font-size: 12px;
+    color: gray;
+}
+
+.container-pdf.drag-active{
+    border: 2px dashed #7861f4;
+    background-color: rgba(120, 97, 244, 0.1);
+}
+#passwordMessage{
+    margin: 0;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
