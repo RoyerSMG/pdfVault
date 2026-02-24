@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
         formData.append("file", file);
         formData.append("password", password);
 
-        const response = await fetch("https://pdfvault-vkug.onrender.com/encrypt", {
+        const response = await fetch("https://royermartinez04.pythonanywhere.com/encrypt", {
             method: "POST",
             body: formData
         });

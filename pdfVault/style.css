@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-body {
+body, html {
     width: 100%;
     height: 100vh;
     font-family: 'inter', sans-serif;
@@ -13,10 +13,11 @@ body {
 
 header {
     background-color: rgb(20, 20, 36);
-    height: 10%;
+    /* height: 10%; */
     display: flex;
     align-items: center;
-    padding-left: 20px;
+    /* padding-left: 20px; */
+    padding: 15px 20px;
     box-shadow: 0px 4px 6px rgba(255, 255, 255, 0.1);
 }
 
@@ -47,6 +48,7 @@ main {
     margin: 2% 10%;
     height: 80%;
     align-items: stretch;
+    /* flex: 1; */
 }
 
 main section {
@@ -70,6 +72,7 @@ main section {
 .container-pdf .container-upload {
     display: flex;
     flex-direction: column;
+    max-width: 80%;
     /* justify-content: center;
     align-items: center; */
 }
@@ -174,7 +177,8 @@ main section {
 }
 
 footer {
-    height: 10%;
+    /* height: 10%; */
+    padding: 15px 0;
     text-align: center;
     font-size: 12px;
     color: gray;
@@ -193,4 +197,97 @@ footer {
 button:disabled {
     opacity: 0.5;
     cursor: not-allowed;
+}
+
+/* Responsive */
+/* móviles pequeños (320px - 480px) */
+@media (min-width: 320px) and (max-width: 480px) {
+    html, body {
+        height: 100%;
+        margin: 0;
+    }
+    body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+    main {
+        margin: 2% 15%;
+        grid-template-columns: 1fr;
+        flex: 1;
+        height: auto;
+    }
+    .container-upload {
+        margin: 10px;
+    }
+    .btn-upload {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+    .container-upload span{
+        font-size: 80px;
+    }
+    .container-upload #fileName {
+        font-size: 10px;
+    }
+    .container-pass {
+        height: auto;
+    }
+    .container-dowmload {
+        height: auto;
+    }
+    h2 {
+        font-size: 16px;
+        margin-bottom: 5px !important;
+    }
+    .input-icon-pass input, .input-icon-confirm input  {
+        font-size: 10px;
+    }
+    .group-pass button {
+        font-size: 16px;
+        height: 30px;
+    }
+}
+/* Tablets / iPads */
+@media (min-width: 481px) and (max-width: 768px) {
+    main {
+        margin: 2% 15%;
+        grid-template-columns: 1fr;
+    }
+    .container-upload span{
+        font-size: 80px;
+    }
+    .container-upload #fileName {
+        font-size: 10px;
+    }
+    .container-pass {
+        height: 50%;
+    }
+    .container-dowmload {
+        height: auto;
+    }
+}
+
+/* Laptops */
+@media (min-width: 769px) and (max-width: 1024px) {
+    main {
+        margin: 2% 15%;
+        grid-template-columns: 1fr;
+    }
+    .container-pass {
+        height: 50%;
+    }
+    .container-dowmload {
+        height: auto;
+    }
+}
+
+/* Escritorio */
+@media (min-width: 1025px) and (max-width: 1200px) {
+
+}
+
+/* Pantallas grandes */
+@media (min-width: 1201px) {
+
 }
