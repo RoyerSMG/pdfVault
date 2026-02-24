@@ -1,4 +1,19 @@
 document.addEventListener("DOMContentLoaded", () => {
+    // 👁️ Mostrar / ocultar contraseña
+    document.querySelectorAll(".toggle-password").forEach(icon => {
+        icon.addEventListener("click", () => {
+            const targetId = icon.getAttribute("data-target");
+            const input = document.getElementById(targetId);
+
+            if (input.type === "password") {
+                input.type = "text";
+                icon.textContent = "visibility_off";
+            } else {
+                input.type = "password";
+                icon.textContent = "visibility";
+            }
+        });
+    });
 
   // 👇 AQUÍ VA el código del drag & drop + click del section
     const dropArea = document.getElementById("dropArea");
@@ -95,6 +110,18 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
         }
 
+        const loader = document.getElementById("loader");
+        const btnText = document.getElementById("btnText");
+        const encryptBtn = document.getElementById("encryptBtn");
+
+        // Mostrar loader
+        btnText.style.display = "none";
+        loader.style.display = "flex";
+        encryptBtn.disabled = true;
+
+        // Forzar render
+        await new Promise(resolve => setTimeout(resolve, 50));
+
         const downloadArea = document.getElementById("downloadArea");
         downloadArea.innerHTML = "";
 
@@ -136,6 +163,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         downloadArea.appendChild(link);
         }
+
+        // 🔽 RESTAURAR BOTÓN
+        loader.style.display = "none";
+        btnText.style.display = "inline";
+        encryptBtn.disabled = false;
 
     });
 

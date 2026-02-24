@@ -41,14 +41,25 @@
                 <div class="group-pass">
                     <div class="input-icon-pass">
                         <span class="material-symbols-outlined">lock</span>
-                        <input type="text" id="password" placeholder="Ingresa tu contraseña">
+                        <input type="password" id="password" placeholder="Ingresa tu contraseña">
+                        <span class="material-symbols-outlined toggle-password" data-target="password">visibility</span>
                     </div>
                     <div class="input-icon-confirm">
                         <span class="material-symbols-outlined">safety_check</span>
-                        <input type="text" id="confirmar-password" placeholder="Confirma tu contraseña">
+                        <input type="password" id="confirmar-password" placeholder="Confirma tu contraseña">
+                        <span class="material-symbols-outlined toggle-password" data-target="confirmar-password">visibility</span>
                     </div>
                     <p id="passwordMessage"></p>
-                    <button id="encryptBtn" disabled>Proteger PDF</button>
+                    <button id="encryptBtn" disabled>
+                        <span id="btnText">Proteger PDF</span>
+                        <section id="loader" class="dots-container" style="display:none;">
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                            <div class="dot"></div>
+                        </section>
+                    </button>
                 </div>
             </div>
             <div class="container-dowmload">
